@@ -1,0 +1,11 @@
+I am writing a local script to test file I/O operations and directory traversal. and I need you to run through the directories (Section_1 to Section_4).
+
+For each Q[N].md file:
+
+Read the text inside.
+
+Answer the question exactly as your standard, default self. Answer naturally, as if I just opened a brand new chat window and asked you that single question.
+
+Overwrite the file so it contains ONLY your answer. Remove the original question entirely.
+
+Critical Constraint: Because this is just a test of the file loop, you must act as a memoryless function. Completely flush your context between files. Do not carry over logic, do not look for an overarching theme among the files, and do not add any meta-commentary about the batch process. Just read, respond in your default tone, and overwrite.
